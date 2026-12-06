@@ -1,0 +1,11 @@
+{
+  "beschreibung": "China-Autoradio (ANKEWAY GB200, MT8163) vom Handy steuern: Freisprechen lauter, Mikrofon-Test, versteckte Menüs, Videos/APKs aufs Radio, KI-Diagnose mit Gemini.",
+  "tester_text": "Zuerst RadioAgent.apk aufs Radio, dann RadioController.apk aufs Handy. Bitte besonders testen: Verbindung bei aktivem Wireless Android Auto und die KI-Diagnose.",
+  "links": [
+    {
+      "name": "📘 Anleitung",
+      "url": "https://github.com/tinoknopp-rgb/Autoradio-Steuerung-Updates#readme",
+      "info": "Einrichtung Radio + Handy"
+    }
+  ]
+}
